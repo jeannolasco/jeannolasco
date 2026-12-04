@@ -81,4 +81,4 @@ En 3 años en el sector minero (proyecto Antapaccay – Glencore):
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-jeannolasco-DCE8F5?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/jeannolasco)
 [![Email](https://img.shields.io/badge/Email-jean__nq%40outlook.com-E8EEF4?style=flat-square&logo=microsoftoutlook&logoColor=0078D4)](mailto:jean_nq@outlook.com)
 
-Perú · Abierto a oportunidades como **Power Platform Developer · BI Developer · Data Analyst**
+Perú · **Power Platform Developer · BI Developer · Data Analyst**
