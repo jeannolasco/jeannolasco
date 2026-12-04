@@ -36,7 +36,7 @@ En 3 años en el sector minero (proyecto Antapaccay – Glencore):
 |---|---|
 | [**powerapps-design-system**](https://github.com/jeannolasco/powerapps-design-system) | Diseño responsive en Power Apps con fórmulas con nombre: paleta por #hex con tonos automáticos, 4 modelos de pantalla para laptop, tablet y celular, y buenas prácticas de diseño y lógica |
 | [**powerapps-powerfx-playbook**](https://github.com/jeannolasco/powerapps-powerfx-playbook) | Apps canvas robustas sobre SharePoint: Patch con validación, delegación con más de 2000 registros, modo offline con sincronización y control por roles |
-| [**powerbi-dax-toolkit**](https://github.com/jeannolasco/powerbi-dax-toolkit) | Modelado y DAX de nivel productivo: tabla calendario (DAX y M), inteligencia de tiempo, RLS dinámico y KPIs con semáforo |
+| [**powerbi-dax-toolkit**](https://github.com/jeannolasco/powerbi-dax-toolkit) | Modelado y DAX de nivel productivo: tabla calendario (DAX), inteligencia de tiempo, RLS dinámico y KPIs con semáforo |
 
 *Código comentado paso a paso y datos ficticios. No publico información de clientes.*
 
