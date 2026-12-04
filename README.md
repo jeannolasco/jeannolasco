@@ -2,6 +2,8 @@
 
 ### BI & Power Platform Developer · Data Analyst
 
+> *BI & Power Platform Developer with 3 years building end-to-end solutions (Power Apps, Power Automate, Power BI, SQL, Python) for a large mining operation. Open to opportunities in Peru and remote.*
+
 Convierto procesos manuales en **soluciones digitales End-to-End** con el ecosistema Microsoft:
 desde el **diseño de la base de datos** hasta el **dashboard** donde se toma la decisión, pasando por las **apps** de captura y la **automatización** de todo lo que hay en medio.
 
@@ -12,7 +14,6 @@ desde el **diseño de la base de datos** hasta el **dashboard** donde se toma la
 | **Automatización** | Flujos en Power Automate con manejo de errores y reintentos, scripts en PowerShell (PnP) y Python |
 | **Análisis** | Modelo estrella, DAX, Power Query (M) con funciones personalizadas, dashboards en Power BI con RLS |
 
-> *BI & Power Platform Developer with 3 years building end-to-end solutions (Power Apps, Power Automate, Power BI, SQL, Python) for a large mining operation. Open to opportunities in Peru and remote.*
 
 ---
 
@@ -29,8 +30,11 @@ En 3 años en el sector minero (proyecto Antapaccay – Glencore):
 
 ## Proyectos destacados
 
+[![Power Apps Design System: modelo B en laptop y celular](https://raw.githubusercontent.com/jeannolasco/powerapps-design-system/main/docs/img/portada.png)](https://github.com/jeannolasco/powerapps-design-system)
+
 | Proyecto | Qué demuestra |
 |---|---|
+| [**powerapps-design-system**](https://github.com/jeannolasco/powerapps-design-system) | Diseño responsive en Power Apps con fórmulas con nombre: paleta por #hex con tonos automáticos, 4 modelos de pantalla para laptop, tablet y celular, y buenas prácticas de diseño y lógica |
 | [**powerapps-powerfx-playbook**](https://github.com/jeannolasco/powerapps-powerfx-playbook) | Apps canvas robustas sobre SharePoint: Patch con validación, delegación con más de 2000 registros, modo offline con sincronización y control por roles |
 | [**powerbi-dax-toolkit**](https://github.com/jeannolasco/powerbi-dax-toolkit) | Modelado y DAX de nivel productivo: tabla calendario (DAX y M), inteligencia de tiempo, RLS dinámico y KPIs con semáforo |
 
